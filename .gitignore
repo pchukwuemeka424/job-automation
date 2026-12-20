@@ -1,0 +1,27 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.DS_Store
+node_modules/
+frontend/.next/
+frontend/out/
+backups/
+*.log
+/tmp/
+.careeros_storage/
+nginx/certs/*.pem
+!nginx/certs/.gitkeep
+agent-tools/
+
+# Local process logs and pid files from scripts/start-all.sh
+logs/
+.run/
+
+# Celery beat schedule database (runtime state)
+*.db
