@@ -4,6 +4,16 @@ Production-oriented SaaS platform that autonomously discovers UK vacancies throu
 
 Autopilot runs in the cloud via Celery workers — users do not need to keep a browser open.
 
+## Screenshots
+
+### Overview dashboard
+
+![Overview dashboard](docs/screenshots/overview.png)
+
+### Agent pipeline
+
+![Agent pipeline](docs/screenshots/pipeline.png)
+
 ## Architecture
 
 Modular monolith:
